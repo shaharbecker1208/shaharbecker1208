@@ -1,1 +1,1 @@
-<img src="name.svg" alt="Shahar Becker" width="280">
+<img src="cat.svg" alt="A pixel cat writing code" width="420">
